@@ -121,4 +121,7 @@ route('GET', '/api/record/:id', ['admin', 'teacher', 'student'], ({ params, user
 });
 
 const PORT = process.env.PORT || 3001;
-server.listen(PORT, () => console.log(`Student Management System: http://localhost:${PORT}`));
+
+server.listen(PORT, '0.0.0.0', () => {
+    console.log(`EduManage running on port ${PORT}`);
+});
